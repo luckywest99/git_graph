@@ -1,0 +1,8 @@
+print("Hello!!! word")
+print("Hello!!! word")
+print("Hello!!! word")
+print("Hello!!! word")
+print("Hello!!! word")
+print("Hello!!! word")
+print("Hello!!! word")
+print("Hello!!! word sample 03")
